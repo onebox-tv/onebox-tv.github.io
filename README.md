@@ -4,11 +4,11 @@ OneBox 是 Apple TV 上的用户媒体播放器，连接用户自行提供的 Em
 
 ## 公开页面
 
-- [网站首页](https://11642509.github.io/onebox-public/)
-- [隐私政策](https://11642509.github.io/onebox-public/privacy.html)
-- [使用与支持](https://11642509.github.io/onebox-public/support.html)
-- [开源许可与下载](https://11642509.github.io/onebox-public/licenses.html)
-- [源码、动态库替换包及校验值](https://github.com/11642509/onebox-public/releases/tag/v1)
+- [网站首页](https://onebox-tv.github.io/)
+- [隐私政策](https://onebox-tv.github.io/privacy.html)
+- [使用与支持](https://onebox-tv.github.io/support.html)
+- [开源许可与下载](https://onebox-tv.github.io/licenses.html)
+- [源码、动态库替换包及校验值](https://github.com/onebox-tv/onebox-tv.github.io/releases/tag/v1)
 
 本仓库仅存放公开网页与分发说明。OneBox 应用源码、开发者签名凭证、用户服务器配置和验收日志不在此仓库。
 
@@ -34,6 +34,6 @@ GitHub Pages 从 main 分支根目录发布；网站为无脚本的静态 HTML/C
 
 ## 播放演示
 
-- [六条样片的示例目录](https://11642509.github.io/onebox-public/demo/onebox-demo-catalog.json)
-- [两路测试图的频道列表](https://11642509.github.io/onebox-public/demo/onebox-demo.m3u)
-- [自制测试图 MP4](https://11642509.github.io/onebox-public/demo/onebox-demo.mp4)
+- [六条样片的示例目录](https://onebox-tv.github.io/demo/onebox-demo-catalog.json)
+- [两路测试图的频道列表](https://onebox-tv.github.io/demo/onebox-demo.m3u)
+- [自制测试图 MP4](https://onebox-tv.github.io/demo/onebox-demo.mp4)
