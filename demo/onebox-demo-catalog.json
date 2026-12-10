@@ -1,0 +1,57 @@
+{
+  "page": 1,
+  "pagecount": 1,
+  "total": 6,
+  "list": [
+    {
+      "vod_id": "apple-bip-bop",
+      "vod_name": "Apple Bip Bop",
+      "type_name": "HLS Test Pattern",
+      "vod_content": "Apple Developer test pattern with timecode, audio and captions.",
+      "vod_play_from": "Apple Developer",
+      "vod_play_url": "Play$https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_adv_example_hevc/master.m3u8"
+    },
+    {
+      "vod_id": "onebox-test-pattern",
+      "vod_name": "OneBox Test Pattern",
+      "type_name": "HLS Test Pattern",
+      "vod_pic": "test-pattern.jpg",
+      "vod_content": "Original OneBox test pattern with a frame counter and audio tone.",
+      "vod_play_from": "OneBox Demo",
+      "vod_play_url": "Play$channel-a.m3u8"
+    },
+    {
+      "vod_id": "apple-bip-bop-4x3",
+      "vod_name": "Apple Bip Bop 4:3",
+      "type_name": "HLS Test Pattern",
+      "vod_content": "Apple CDN test pattern for checking 4:3 playback.",
+      "vod_play_from": "Apple Developer",
+      "vod_play_url": "Play$https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_4x3/bipbop_4x3_variant.m3u8"
+    },
+    {
+      "vod_id": "onebox-color-bars",
+      "vod_name": "OneBox Color Bars",
+      "type_name": "HLS Test Pattern",
+      "vod_pic": "color-bars.jpg",
+      "vod_content": "Original OneBox color bars with an audio tone.",
+      "vod_play_from": "OneBox Demo",
+      "vod_play_url": "Play$channel-b.m3u8"
+    },
+    {
+      "vod_id": "apple-trailer",
+      "vod_name": "Apple TV Trailer",
+      "type_name": "HLS Example",
+      "vod_content": "Apple Developer trailer example with AVC, HEVC and Dolby Vision variants.",
+      "vod_play_from": "Apple Developer",
+      "vod_play_url": "Play$https://devstreaming-cdn.apple.com/videos/streaming/examples/adv_dv_atmos/main.m3u8"
+    },
+    {
+      "vod_id": "apple-trailer-interstitial",
+      "vod_name": "Apple TV Trailer · Interstitials",
+      "type_name": "HLS Example",
+      "vod_content": "Apple Developer example of the same trailer with HLS interstitials.",
+      "vod_play_from": "Apple Developer",
+      "vod_play_url": "Play$https://devstreaming-cdn.apple.com/videos/streaming/examples/interstitial-sample/mvp_interstitial_sample.m3u8"
+    }
+  ]
+}

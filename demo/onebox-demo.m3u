@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="onebox-demo-a" group-title="OneBox Demo",Test Pattern
+channel-a.m3u8
+#EXTINF:-1 tvg-id="onebox-demo-b" group-title="OneBox Demo",Color Bars
+channel-b.m3u8

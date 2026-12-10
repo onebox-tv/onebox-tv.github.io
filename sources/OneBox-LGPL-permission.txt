@@ -1,0 +1,21 @@
+OneBox — permission for LGPL library modification and replacement
+Copyright 2026 Wei Mao
+
+You may modify OneBox for your own use to replace or debug changes to the
+LGPL-covered libraries it uses, and reverse engineer OneBox for debugging
+such modifications. This permission applies to the accompanying unencrypted
+application object form and prevails over any conflicting restriction in
+OneBox's general application terms for these purposes.
+
+You may build a modified, interface-compatible VLCKit.framework, replace the
+distributed dynamic framework, and re-sign and install the resulting app
+using your own Apple signing identity and applicable provisioning profile.
+No original developer signing key or account is required or provided.
+
+The LGPL and other third-party licenses continue to govern their covered
+components. Preserve their notices. This permission does not change the
+licenses of third-party components or transfer copyright in OneBox.
+
+Sources, build materials and the matching replacement kit are distributed
+together through OneBox's software materials website. Contact for copies
+or questions: Wei Mao, 11642509@qq.com.
