@@ -34,6 +34,9 @@ GitHub Pages 从 main 分支根目录发布；网站为无脚本的静态 HTML/C
 
 ## 播放演示
 
+- [六段 OneBox 图标动效短片](https://onebox-tv.github.io/demo/brand/)
+- [原创短片的主页目录](https://onebox-tv.github.io/demo/onebox-brand-catalog.json)
+- [原创短片的两路测试频道](https://onebox-tv.github.io/demo/onebox-brand.m3u)
 - [六条样片的示例目录](https://onebox-tv.github.io/demo/onebox-demo-catalog.json)
 - [两路测试图的频道列表](https://onebox-tv.github.io/demo/onebox-demo.m3u)
 - [自制测试图 MP4](https://onebox-tv.github.io/demo/onebox-demo.mp4)

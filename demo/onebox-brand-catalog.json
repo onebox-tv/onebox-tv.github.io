@@ -1,0 +1,67 @@
+{
+  "page": 1,
+  "pagecount": 1,
+  "total": 6,
+  "list": [
+    {
+      "vod_id": "onebox-brand-petal-signal",
+      "vod_name": "Petal Signal",
+      "vod_pic": "brand/petal-signal.jpg",
+      "vod_content": "Original OneBox motion short made with the app's Apple TV icon and synthesized music.",
+      "vod_duration": "0:18",
+      "type_name": "OneBox Motion Shorts",
+      "vod_play_from": "MP4$$$HLS",
+      "vod_play_url": "Play$brand/petal-signal.mp4$$$Play$brand/petal-signal-hls/index.m3u8"
+    },
+    {
+      "vod_id": "onebox-brand-peach-orbit",
+      "vod_name": "Peach Orbit",
+      "vod_pic": "brand/peach-orbit.jpg",
+      "vod_content": "Original OneBox motion short made with the app's Apple TV icon and synthesized music.",
+      "vod_duration": "0:24",
+      "type_name": "OneBox Motion Shorts",
+      "vod_play_from": "MP4",
+      "vod_play_url": "Play$brand/peach-orbit.mp4"
+    },
+    {
+      "vod_id": "onebox-brand-violet-echo",
+      "vod_name": "Violet Echo",
+      "vod_pic": "brand/violet-echo.jpg",
+      "vod_content": "Original OneBox motion short made with the app's Apple TV icon and synthesized music.",
+      "vod_duration": "0:30",
+      "type_name": "OneBox Motion Shorts",
+      "vod_play_from": "MP4",
+      "vod_play_url": "Play$brand/violet-echo.mp4"
+    },
+    {
+      "vod_id": "onebox-brand-blue-hour",
+      "vod_name": "Blue Hour",
+      "vod_pic": "brand/blue-hour.jpg",
+      "vod_content": "Original OneBox motion short made with the app's Apple TV icon and synthesized music.",
+      "vod_duration": "0:36",
+      "type_name": "OneBox Motion Shorts",
+      "vod_play_from": "MP4$$$HLS",
+      "vod_play_url": "Play$brand/blue-hour.mp4$$$Play$brand/blue-hour-hls/index.m3u8"
+    },
+    {
+      "vod_id": "onebox-brand-midnight-bloom",
+      "vod_name": "Midnight Bloom",
+      "vod_pic": "brand/midnight-bloom.jpg",
+      "vod_content": "Original OneBox motion short made with the app's Apple TV icon and synthesized music.",
+      "vod_duration": "0:42",
+      "type_name": "OneBox Motion Shorts",
+      "vod_play_from": "MP4",
+      "vod_play_url": "Play$brand/midnight-bloom.mp4"
+    },
+    {
+      "vod_id": "onebox-brand-slow-signal",
+      "vod_name": "Slow Signal",
+      "vod_pic": "brand/slow-signal.jpg",
+      "vod_content": "Original OneBox motion short made with the app's Apple TV icon and synthesized music.",
+      "vod_duration": "1:48",
+      "type_name": "OneBox Motion Shorts",
+      "vod_play_from": "MP4",
+      "vod_play_url": "Play$brand/slow-signal.mp4"
+    }
+  ]
+}

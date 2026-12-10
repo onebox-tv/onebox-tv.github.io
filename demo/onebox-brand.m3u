@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="onebox-brand-petal-signal" tvg-logo="brand/petal-signal.jpg" group-title="OneBox Demo",Petal Signal
+brand/petal-signal-hls/index.m3u8
+#EXTINF:-1 tvg-id="onebox-brand-blue-hour" tvg-logo="brand/blue-hour.jpg" group-title="OneBox Demo",Blue Hour
+brand/blue-hour-hls/index.m3u8
