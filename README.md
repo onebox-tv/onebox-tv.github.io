@@ -30,7 +30,7 @@ GitHub Pages 从 main 分支根目录发布；网站为无脚本的静态 HTML/C
 
 第三方组件遵循各自许可证，完整版权告知见许可页和源码包；本仓库的公开可见性不改变 OneBox 应用的版权或第三方许可。
 
-支持与隐私联系：Wei Mao，11642509@qq.com。请勿在公开 Issue 或邮件中发送密码、令牌、私人媒体地址或签名凭证。
+请通过 [OneBox 项目支持](https://github.com/onebox-tv/onebox-tv.github.io/issues) 联系我们。Issue 是公开的。需要私下处理的隐私请求，可先提交一条不含个人信息的 Issue，注明希望私下联系。
 
 ## 播放演示
 

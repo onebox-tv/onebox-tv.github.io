@@ -1,5 +1,5 @@
 OneBox — permission for LGPL library modification and replacement
-Copyright 2026 Wei Mao
+Copyright 2026 OneBox
 
 You may modify OneBox for your own use to replace or debug changes to the
 LGPL-covered libraries it uses, and reverse engineer OneBox for debugging
@@ -17,5 +17,5 @@ components. Preserve their notices. This permission does not change the
 licenses of third-party components or transfer copyright in OneBox.
 
 Sources, build materials and the matching replacement kit are distributed
-together through OneBox's software materials website. Contact for copies
-or questions: Wei Mao, 11642509@qq.com.
+together through OneBox's software materials website. For copies or questions,
+contact OneBox at https://github.com/onebox-tv/onebox-tv.github.io/issues.
